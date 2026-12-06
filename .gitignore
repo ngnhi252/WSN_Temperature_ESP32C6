@@ -1,0 +1,10 @@
+# ESP-IDF generated build output and downloaded managed dependencies
+**/build/
+**/managed_components/
+**/sdkconfig.old
+
+# Machine-specific VS Code and local OS/editor files
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
